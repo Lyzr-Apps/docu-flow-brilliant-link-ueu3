@@ -1,0 +1,30 @@
+{
+  "agent_name": "Document Finalizer",
+  "agent_id": "699a1e7f22d14f71e72922b3",
+  "description": "Polishes formatting, generates summaries, ensures consistency, and outputs the final publishable technical documentation as a downloadable file.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "table_of_contents": "string",
+    "final_document": "string",
+    "metadata": "string",
+    "changelog": "string"
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "table_of_contents": "sample string",
+    "final_document": "sample string",
+    "metadata": "sample string",
+    "changelog": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

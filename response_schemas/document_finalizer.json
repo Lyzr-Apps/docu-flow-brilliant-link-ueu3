@@ -1,0 +1,27 @@
+{
+  "agent_name": "Document Finalizer",
+  "agent_id": "699a1e7f22d14f71e72922b3",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "executive_summary": {"type": "string"},
+          "table_of_contents": {"type": "string"},
+          "final_document": {"type": "string"},
+          "metadata": {"type": "string"},
+          "changelog": {"type": "string"}
+        },
+        "required": ["executive_summary", "table_of_contents", "final_document", "metadata", "changelog"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "fields": ["executive_summary", "table_of_contents", "final_document", "metadata", "changelog"]
+}

@@ -1,0 +1,24 @@
+{
+  "agent_name": "Documentation Coordinator",
+  "agent_id": "699a1e7f4274f089c16d42fc",
+  "description": "Coordinates sub-agents to fetch GitHub and Slack context, aggregates inputs, and produces a structured documentation draft for the DocFlow platform.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overview": "string",
+    "key_changes": "string",
+    "api_reference": "string",
+    "discussion_summary": "string",
+    "action_items": "string",
+    "full_draft": "string"
+  },
+  "example_response": {
+    "overview": "sample string",
+    "key_changes": "sample string",
+    "api_reference": "sample string",
+    "discussion_summary": "sample string",
+    "action_items": "sample string",
+    "full_draft": "sample string"
+  }
+}

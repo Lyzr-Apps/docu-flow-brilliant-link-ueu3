@@ -1,0 +1,58 @@
+{
+  "app_name": "DocFlow - Automated Technical Documentation Platform",
+  "pattern": "manager-subagent-hybrid",
+  "agents": {
+    "github_context_agent": {
+      "agent_id": "699a1e617a83a1f004cc0ca2",
+      "name": "GitHub Context Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "file_output": false,
+      "managed_by": "699a1e7f4274f089c16d42fc"
+    },
+    "slack_feedback_agent": {
+      "agent_id": "699a1e61520a48afa0342cba",
+      "name": "Slack Feedback Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "file_output": false,
+      "managed_by": "699a1e7f4274f089c16d42fc"
+    },
+    "documentation_coordinator": {
+      "agent_id": "699a1e7f4274f089c16d42fc",
+      "name": "Documentation Coordinator",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "file_output": false,
+      "managed_agents": [
+        "699a1e617a83a1f004cc0ca2",
+        "699a1e61520a48afa0342cba"
+      ]
+    },
+    "document_finalizer": {
+      "agent_id": "699a1e7f22d14f71e72922b3",
+      "name": "Document Finalizer",
+      "type": "independent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "file_output": true
+    }
+  },
+  "agent_ids": [
+    "699a1e617a83a1f004cc0ca2",
+    "699a1e61520a48afa0342cba",
+    "699a1e7f4274f089c16d42fc",
+    "699a1e7f22d14f71e72922b3"
+  ]
+}

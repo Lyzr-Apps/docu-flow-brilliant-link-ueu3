@@ -1,0 +1,28 @@
+{
+  "agent_name": "Documentation Coordinator",
+  "agent_id": "699a1e7f4274f089c16d42fc",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "overview": {"type": "string"},
+          "key_changes": {"type": "string"},
+          "api_reference": {"type": "string"},
+          "discussion_summary": {"type": "string"},
+          "action_items": {"type": "string"},
+          "full_draft": {"type": "string"}
+        },
+        "required": ["overview", "key_changes", "api_reference", "discussion_summary", "action_items", "full_draft"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "fields": ["overview", "key_changes", "api_reference", "discussion_summary", "action_items", "full_draft"]
+}

@@ -1,0 +1,27 @@
+{
+  "agent_name": "GitHub Context Agent",
+  "agent_id": "699a1e617a83a1f004cc0ca2",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "related_issues": {"type": "string"},
+          "pull_requests": {"type": "string"},
+          "recent_commits": {"type": "string"},
+          "breaking_changes": {"type": "string"},
+          "summary": {"type": "string"}
+        },
+        "required": ["related_issues", "pull_requests", "recent_commits", "breaking_changes", "summary"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "fields": ["related_issues", "pull_requests", "recent_commits", "breaking_changes", "summary"]
+}

@@ -1,0 +1,21 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Documentation Request", "nodeCategory": "input"},
+    {"id": "documentation_coordinator", "type": "Agent", "label": "Documentation Coordinator", "nodeCategory": "agent"},
+    {"id": "github_context_agent", "type": "Agent", "label": "GitHub Context Agent", "nodeCategory": "agent"},
+    {"id": "slack_feedback_agent", "type": "Agent", "label": "Slack Feedback Agent", "nodeCategory": "agent"},
+    {"id": "output_draft", "type": "Output", "label": "Draft Output", "nodeCategory": "text"},
+    {"id": "document_finalizer", "type": "Agent", "label": "Document Finalizer", "nodeCategory": "agent"},
+    {"id": "final_output", "type": "Output", "label": "Final Documentation", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "documentation_coordinator"},
+    {"source": "documentation_coordinator", "target": "github_context_agent"},
+    {"source": "documentation_coordinator", "target": "slack_feedback_agent"},
+    {"source": "github_context_agent", "target": "documentation_coordinator"},
+    {"source": "slack_feedback_agent", "target": "documentation_coordinator"},
+    {"source": "documentation_coordinator", "target": "output_draft"},
+    {"source": "output_draft", "target": "document_finalizer"},
+    {"source": "document_finalizer", "target": "final_output"}
+  ]
+}
